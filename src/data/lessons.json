@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "Rangée de base (Main Gauche)",
+    "description": "Apprenez les touches A, S, D, F avec votre main gauche.",
+    "targetKeys": ["a", "s", "d", "f"],
+    "content": "asdf asdf asdf ff dd ss aa af sd fa ds",
+    "level": 1
+  },
+  {
+    "id": 2,
+    "title": "Rangée de base (Main Droite)",
+    "description": "Apprenez les touches J, K, L, ; avec votre main droite.",
+    "targetKeys": ["j", "k", "l", ";"],
+    "content": "jkl; jkl; jkl; ;; ll kk jj jk l; kj l;",
+    "level": 1
+  },
+  {
+    "id": 3,
+    "title": "Les touches centrales",
+    "description": "Extension de l'index pour atteindre G et H.",
+    "targetKeys": ["g", "h"],
+    "content": "fghj fghj fghj gggg hhhh gh gh fg hj ghgh",
+    "level": 1
+  },
+  {
+    "id": 4,
+    "title": "Rangée de base complète",
+    "description": "Pratiquez toute la rangée centrale.",
+    "targetKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";"],
+    "content": "asdfg hjkl; al sk dj fh g; asdfg hjkl;",
+    "level": 1
+  },
+  {
+    "id": 5,
+    "title": "Rangée supérieure (Gauche)",
+    "description": "Apprenez Q, W, E, R, T.",
+    "targetKeys": ["q", "w", "e", "r", "t"],
+    "content": "qwert qwert qwert qq ww ee rr tt qt we rt",
+    "level": 2
+  },
+  {
+    "id": 6,
+    "title": "Rangée supérieure (Droite)",
+    "description": "Apprenez Y, U, I, O, P.",
+    "targetKeys": ["y", "u", "i", "o", "p"],
+    "content": "yuiop yuiop yuiop yy uu ii oo pp yp ui op",
+    "level": 2
+  },
+  {
+    "id": 7,
+    "title": "Rangée supérieure complète",
+    "description": "Combinez toutes les touches du haut.",
+    "targetKeys": ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+    "content": "qwert yuiop we rt ui op qy wu ei ro tp",
+    "level": 2
+  },
+  {
+    "id": 8,
+    "title": "Rangée inférieure (Gauche)",
+    "description": "Apprenez Z, X, C, V, B.",
+    "targetKeys": ["z", "x", "c", "v", "b"],
+    "content": "zxcvb zxcvb zxcvb zz xx cc vv bb zv xc vb",
+    "level": 3
+  },
+  {
+    "id": 9,
+    "title": "Rangée inférieure (Droite)",
+    "description": "Apprenez N, M, virgule et point.",
+    "targetKeys": ["n", "m", ",", "."],
+    "content": "nm,. nm,. nm,. nn mm ,, .. n. m, n, m.",
+    "level": 3
+  },
+  {
+    "id": 10,
+    "title": "Vitesse : Mots de base",
+    "description": "Mots formés avec les rangées centrale et supérieure.",
+    "targetKeys": ["a", "s", "d", "e", "r", "t", "y", "u", "i", "o"],
+    "content": "tres yard tree user star true easy road",
+    "level": 3
+  },
+  {
+    "id": 11,
+    "title": "Mots complets (Alphabet)",
+    "description": "Pratiquez avec toutes les lettres de l'alphabet.",
+    "targetKeys": ["a", "z"],
+    "content": "pack my box with five dozen liquor jugs",
+    "level": 4
+  },
+  {
+    "id": 12,
+    "title": "La touche Majuscule (Shift)",
+    "description": "Apprenez à utiliser les majuscules.",
+    "targetKeys": ["A", "Z", "S", "D", "F", "J", "K", "L"],
+    "content": "Apple Zebra Sky Door Fire Jump Kite Lake",
+    "level": 4
+  },
+  {
+    "id": 13,
+    "title": "Nombres (Main Gauche)",
+    "description": "Apprenez les chiffres 1, 2, 3, 4, 5.",
+    "targetKeys": ["1", "2", "3", "4", "5"],
+    "content": "12345 12345 123 451 234 521 342 154 321",
+    "level": 5
+  },
+  {
+    "id": 14,
+    "title": "Nombres (Main Droite)",
+    "description": "Apprenez les chiffres 6, 7, 8, 9, 0.",
+    "targetKeys": ["6", "7", "8", "9", "0"],
+    "content": "67890 67890 678 906 789 067 897 608 976",
+    "level": 5
+  },
+  {
+    "id": 15,
+    "title": "Combinaison Chiffres",
+    "description": "Pratiquez tous les chiffres du clavier.",
+    "targetKeys": ["0", "9"],
+    "content": "10 29 38 47 56 65 74 83 92 01 1992 2024",
+    "level": 5
+  },
+  {
+    "id": 16,
+    "title": "Symboles Communs",
+    "description": "Pratiquez les symboles de base.",
+    "targetKeys": ["!", "@", "#", "$", "%", "&", "*", "(", ")"],
+    "content": "(! @) [# $] % & * (1) @2 #3 $4 %5 &6",
+    "level": 6
+  },
+  {
+    "id": 17,
+    "title": "Phrases courtes",
+    "description": "Pratiquez la fluidité avec des phrases simples.",
+    "targetKeys": ["a", "z"],
+    "content": "The quick brown fox jumps over the lazy dog.",
+    "level": 7
+  },
+  {
+    "id": 18,
+    "title": "Phrases en Français",
+    "description": "Pratiquez la dactylographie en français.",
+    "targetKeys": ["a", "z"],
+    "content": "Le chat noir dort sur le tapis du salon.",
+    "level": 7
+  },
+  {
+    "id": 19,
+    "title": "Pratique du Code",
+    "description": "Idéal pour les futurs développeurs.",
+    "targetKeys": ["{", "}", "(", ")", ";", "=", ">"],
+    "content": "const main = () => { console.log('hello'); };",
+    "level": 8
+  },
+  {
+    "id": 20,
+    "title": "Défi Final : Maîtrise",
+    "description": "Un texte long pour tester votre endurance.",
+    "targetKeys": ["a", "z"],
+    "content": "Learning to type is like learning to play a musical instrument. It takes patience and regular practice to build muscle memory. Keep your head up and eyes on the screen.",
+    "level": 10
+  }
+]
